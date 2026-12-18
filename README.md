@@ -6,7 +6,7 @@ The dashboard provides a high-level overview of the student's enrolment status a
 
 ## Data Source 
 
-Case study number 3: The Learnyx Edtech Company's student dataset was used in the analysis. The dataset contains records of student ID, completion status, assessment and attendance rates, mode of learning delivery and other data relating to course tracks across different cohorts and campuses. The analysis covered the entirety of the data, and there were 1200 records. [The dataset can be accessed here] 
+Case study number 3: The Learnyx Edtech Company's student dataset was used in the analysis. The dataset contains records of student ID, completion status, assessment and attendance rates, mode of learning delivery and other data relating to course tracks across different cohorts and campuses. The analysis covered the entirety of the data, and there were 1200 records. 
 
 ## Data Cleaning 
 
