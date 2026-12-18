@@ -17,6 +17,7 @@ Some of the data columns, such as Assessment and Attendance Rates, had missing v
 Students who have been estimated to be at risk of not completing the program should be assigned private, separate instructors to guide them and monitor their performances closely, to be able to ascertain the reasons behind such performances and proffer the utmost recommendations to help improve their learning outcomes, ultimately boosting the morale of Learynx Edtech Company teachers and leadership. 
 
 ## Dashboard: 
+<img width="1399" height="875" alt="excel_capstone" src="https://github.com/user-attachments/assets/1e52fb87-69f2-447a-b1ab-095b5b87bcfc" />
 
 
 
